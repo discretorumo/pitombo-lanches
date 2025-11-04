@@ -1,0 +1,30 @@
+Video Script: 90-120 seconds — Quick Training for Staff
+
+Shot 1 (0-10s): Intro
+- Title card: "Platform Quick Training"
+- Voiceover: "Welcome — in 90 seconds we'll show how to manage the main flows."
+
+Shot 2 (10-30s): Upload Logo (Admin)
+- Screen capture / mockup showing Admin > Appearance.
+- VO: "Go to Settings → Appearance. Click Upload Logo, choose PNG, crop and save. The new logo appears immediately."
+
+Shot 3 (30-50s): Create Product (Admin)
+- Show Catalog → Products → New Product form being filled.
+- VO: "Create a product: name, price, photo, and optional extras. Save to publish."
+
+Shot 4 (50-70s): Accept Order (PDV)
+- Show incoming order in Counter (PDV), click Accept, transfer to Kitchen.
+- VO: "At the counter accept incoming orders. You can transfer pickup orders to delivery if needed."
+
+Shot 5 (70-90s): Track Delivery (Customer/Driver)
+- Show Driver app with map and customer live tracking.
+- VO: "Driver starts delivery — customer follows live GPS. Mark as delivered when complete."
+
+Shot 6 (90-100s): Outro
+- Call to action: "Practice these steps in your test account. For help, check the admin docs."
+- End card with contact or repo link.
+
+Notes:
+- Keep screen text large and readable.
+- Use quick cuts and zooms on clicks.
+- Add captions for clarity.
